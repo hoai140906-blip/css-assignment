@@ -1,42 +1,40 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Học tập cùng CSS - Giới thiệu</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Góc học tập sáng tạo | Về chúng tôi</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Giới thiệu về CSS</h1>
-        <p>Tìm hiểu cách CSS làm cho trang web rõ ràng và dễ sử dụng hơn.</p>
-    </header>
-    <nav aria-label="Điều hướng chính">
-        <ul>
-            <li><a href="index.html">Trang chủ</a></li>
-            <li><a href="about.html">Giới thiệu</a></li>
-            <li><a href="resources.html">Tài nguyên</a></li>
+  <a class="skip-link" href="#main-content">Chuyển đến nội dung chính</a>
+  <header class="site-header">
+    <p class="eyebrow">HỌC TẬP • SÁNG TẠO • PHÁT TRIỂN</p>
+    <h1>Về chúng tôi</h1>
+    <p>Nơi chia sẻ những cách học tích cực và cảm hứng phát triển bản thân.</p>
+  </header>
+  <nav aria-label="Điều hướng chính">
+    <ul>
+      <li><a href="index.html">Trang chủ</a></li>
+      <li><a aria-current="page" href="about.html">Về chúng tôi</a></li>
+      <li><a href="resources.html">Góc cảm hứng</a></li>
+    </ul>
+  </nav>
+  <main id="main-content">
+    <section class="content-panel about-layout">
+      <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=85" alt="Nhóm bạn cùng trao đổi và làm việc">
+      <div>
+        <h2>Mục tiêu của chúng tôi</h2>
+        <p>Góc học tập sáng tạo được xây dựng với mong muốn lan tỏa tinh thần học tập suốt đời. Chúng tôi tin rằng mỗi người có cách tiếp thu khác nhau và việc thử nghiệm những phương pháp mới sẽ giúp hành trình học tập trở nên gần gũi hơn.</p>
+        <h2>Giá trị hướng đến</h2>
+        <ul class="value-list">
+          <li><strong>Chủ động:</strong> tự đặt mục tiêu và chịu trách nhiệm với việc học.</li>
+          <li><strong>Sáng tạo:</strong> tìm cách trình bày kiến thức phù hợp với bản thân.</li>
+          <li><strong>Kết nối:</strong> chia sẻ kinh nghiệm và cùng nhau tiến bộ.</li>
         </ul>
-    </nav>
-    <a class="skip-link" href="#main-content">Skip to Main Content</a>
-    <main id="main-content">
-        <section class="content-card">
-            <h2>CSS là gì?</h2>
-            <p>CSS là ngôn ngữ định kiểu được sử dụng để mô tả cách các phần tử HTML xuất hiện trên trình duyệt. CSS có thể thay đổi màu nền, màu chữ, phông chữ, kích thước, đường viền và vị trí của các phần tử.</p>
-            <p>Với External CSS, các quy tắc định dạng được lưu trong một tệp riêng có phần mở rộng .css. Các trang HTML liên kết đến tệp này bằng phần tử link trong vùng head.</p>
-        </section>
-        <section class="content-card">
-            <h2>Lợi ích của External CSS</h2>
-            <ul class="feature-list">
-                <li>Dùng chung một giao diện cho nhiều trang HTML.</li>
-                <li>Giảm việc lặp lại mã định dạng trong từng trang.</li>
-                <li>Dễ bảo trì và cập nhật thiết kế.</li>
-                <li>Giúp cấu trúc nội dung HTML tách biệt với phần trình bày.</li>
-            </ul>
-        </section>
-    </main>
-    <footer>
-        <p>Bài thực hành External CSS | Thiết kế giao diện web</p>
-    </footer>
+      </div>
+    </section>
+  </main>
+  <footer><p>Góc học tập sáng tạo · Cùng nhau học hỏi mỗi ngày</p></footer>
 </body>
 </html>
