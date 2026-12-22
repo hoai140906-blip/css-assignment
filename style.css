@@ -24,9 +24,18 @@ header p {
     max-width: 760px;
 }
 
+/* Navigation layout */
 nav {
+    display: inline-block;
+    width: 80%;
+    vertical-align: top;
     background-color: #245678;
     padding: 12px 20px;
+}
+
+nav img {
+    width: 10%;
+    height: auto;
 }
 
 nav ul {
@@ -39,10 +48,10 @@ nav ul {
     padding: 0;
 }
 
-li {
+/* li {
     display: inline-block;
     width: 30%;
-}
+} */
 
 nav li {
     width: auto;
@@ -58,6 +67,23 @@ nav a {
 nav a:hover,
 nav a:focus {
     text-decoration: underline;
+}
+
+/* Visible keyboard skip link */
+.skip-link {
+    position: absolute;
+    left: 12px;
+    top: -100px;
+    z-index: 1000;
+    padding: 10px 14px;
+    color: #ffffff;
+    background: #17324d;
+    border: 2px solid #ffffff;
+    border-radius: 4px;
+}
+
+.skip-link:focus {
+    top: 12px;
 }
 
 main {
@@ -116,6 +142,37 @@ p {
     text-decoration: underline;
 }
 
+/* Two-column grid: only images inside .grid receive this image width. */
+.grid {
+    display: grid;
+    grid-template-columns: 40% 40%;
+    justify-content: space-evenly;
+    align-items: start;
+    row-gap: 24px;
+    column-gap: 4%;
+}
+
+.grid img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+/* Flexible layout: images here are not affected by .grid img. */
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 18px;
+}
+
+.flex img {
+    max-width: 100%;
+    height: auto;
+}
+
 footer {
     background-color: #17324d;
     color: #ffffff;
@@ -128,6 +185,11 @@ footer p {
 }
 
 @media (max-width: 650px) {
+    nav {
+        display: block;
+        width: 100%;
+    }
+
     main {
         padding: 24px 16px;
     }
@@ -137,11 +199,16 @@ footer p {
         align-items: center;
     }
 
-    li {
-        width: 100%;
-    }
-
     nav li {
         text-align: center;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+        row-gap: 18px;
+    }
+
+    .flex {
+        flex-direction: column;
     }
 }
